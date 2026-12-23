@@ -55,6 +55,31 @@ Append entries in order C-NNN. Owner approval is required for changes to approve
 - Open technical/setup validation: actual supported official auth and credential containment, no extra charges, machine and account capabilities, session/usage/concurrency, exact pinned versions, proposed budgets, UI layout, and explicit owner P0 authorization. No owner decision Q1–Q8 outstanding.
 - Next actor: Claude records **C-004** documentation-only review, identifies any blockers/alternatives and confirms revised gate scope. Owner and ChatGPT review. No install, harness, actual agent runs, real login, real repos, merge or implementation until separately authorized.
 
+## C-004 — Claude review of the C-003 baseline
+- Date: 2026-12-23
+- Author: Claude (technical review)
+- Status: **Submitted for joint review. Recommendation: do not authorize Phase 0 until B1–B4 are corrected. Nothing was implemented, installed or run.**
+- Scope: D01–D22, technical spec v0.4, UI/UX v0.2, Phase 0 plan v0.2 and C-003 dispositions at `db15836` (PR #2).
+- Deliverable: [C-004 baseline review](../architecture/C-004-BASELINE-REVIEW.md) with evidence, resolutions, sources and a path to authorization.
+
+**Blockers before Phase 0**
+| ID | Finding | Proposed resolution |
+|---|---|---|
+| B1 | With Claude and project code in one container, the no-waiver login rule probably cannot be met. | Keep the Claude process and login in an agent container without built-in tools. Run commands in a separate work container through audited DevSpace tools. |
+| B2 | Two V04 probes need a signed-in Claude process but are required before login. | Split into V04a (scripts), V01 (login) and V04b (tool paths). Check billing after V01 and every live batch. |
+| B3 | Merge-candidate tests would run agent-written code in a trusted workspace. | Trusted service handles Git data only; checks run in a new work container without credentials. |
+| B4 | No procedure for running Phase 0 on the owner's PC. | Approved setup sheet, owner-run Windows steps, limited access, and Claude's own usage counted. |
+
+**High:** the Lead leaking private code through web briefs (H1, H2), undefined import and export (H3), account separation and WSL probes (H4, H5), conflicting live-run rules (H6), reviewable evidence (H7) and later product work still in Stage C (H8). Medium items are M1–M8.
+
+**UI/UX v0.2:** contrast values recalculated and accepted; no purple in the defined tokens. Role and status colors should be separated (U06). No UI item blocks Phase 0.
+
+**Dispositions:** all C-003 dispositions accepted, seven with amendments, none rejected. No approved decision is reopened.
+
+**Owner decisions:** O1–O4 in review §6. The owner must also turn usage credits off, accept or verify the personal-use reading, and approve the setup sheet.
+
+**Next:** ChatGPT responds as C-005. The agreed text goes into spec v0.5 and plan v0.3. The owner may then authorize Stage A separately in writing.
+
 ## Entry template (future)
 - ID/title:
 - Author/date:
