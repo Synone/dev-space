@@ -96,3 +96,14 @@ Append entries in order C-NNN. Owner approval is required for changes to approve
 - Evidence (paths, commits, test results if actually executed):
 - Open decisions and blockers:
 - Next actor and requested work:
+
+## C-006 — Claude review of the C-005 baseline
+- Date: 2026-12-23
+- Author: Claude
+- Status: **No document-level blocker. Claude agrees with C-005.** Phase 0, including Stage A, is not authorized or executed.
+- Scope: C-005 commit `83f82470f0e36fdd8c8aacce07f82f802f2db7a4` (PR #3): spec v0.5, plan v0.3, UX v0.3 and D01–D26. Documents and official sources only; no runtime evidence.
+- Findings: [C-006 review](../architecture/C-006-REVIEW.md). All B, H, M and U responses accepted. Two High refinements: R1, separate launcher accounts for the agent and work containers; R2, no Claude session on the PC in Stage A. Three Medium and one Low.
+- Deliverable: [draft setup sheet](../architecture/PHASE-0-SETUP-SHEET.md), for review only. PC facts are unknown and the commands are untested.
+- Open decision for the owner: accept the H8 sequencing (V06 probe 5 before P2 use, V08b before P3 previews).
+- Next actors: ChatGPT confirms or corrects R1–R5 and reviews the setup sheet as C-007. The owner decides H8, supplies PC facts and confirms credits off and the policy reading. Setup approval and Stage A authorization are separate, later steps.
+- Note: PR #3 is not merged into this branch, because that needs the owner's approval. This entry sits below the template so both merge cleanly.
