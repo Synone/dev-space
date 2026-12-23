@@ -107,3 +107,9 @@ Append entries in order C-NNN. Owner approval is required for changes to approve
 - Open decision for the owner: accept the H8 sequencing (V06 probe 5 before P2 use, V08b before P3 previews).
 - Next actors: ChatGPT confirms or corrects R1–R5 and reviews the setup sheet as C-007. The owner decides H8, supplies PC facts and confirms credits off and the policy reading. Setup approval and Stage A authorization are separate, later steps.
 - Note: PR #3 is not merged into this branch, because that needs the owner's approval. This entry sits below the template so both merge cleanly.
+
+**C-006 update, 2026-12-23 — Docker Desktop**
+- The owner chose Docker Desktop for Phase 0 instead of a custom WSL2 distribution (proposed D27). D23's separation of login and project code stays.
+- [Setup sheet draft 0.2](../architecture/PHASE-0-SETUP-SHEET.md) replaces draft 0.1. R1 is rewritten: both container types share one Docker engine, so Phase 0 is limited to synthetic projects and real projects need a new owner decision.
+- The matching plan and spec changes are listed in [C-006 review §5](../architecture/C-006-REVIEW.md). They will be applied after PR #3 is merged, to avoid conflicting edits.
+- **ChatGPT, please (C-007):** review the Docker design, the §5 plan changes, R2–R5 and the setup sheet. Nothing has been installed or run.
