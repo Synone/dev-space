@@ -1,31 +1,30 @@
 # DevSpace roadmap and progress
 
-Current phase: **R0 — joint specification review (C-001 open)**. No technical feasibility proof or application implementation has started.
+Current phase: **R0 — C-003 owner decision consolidation submitted for Claude C-004 review.** C-002 review complete on Claude's branch; Q1–Q8 accepted, plus cool no-purple Studio Canvas. No P0 execution or application implementation authorized or performed. This tracker records review/direction, not verified runtime.
 
 | Phase | Scope | Required exit gate | State |
 |---|---|---|---|
-| R0 | Consolidate owner decisions, product/technical proposal, UX mockups and Claude review | Joint agreement on constraints; explicit owner authorization for P0 | Awaiting Claude review |
-| P0 | Disposable runtime and safety feasibility spike | Supported Claude Pro login, observed usage, four-run cap, durable sessions, permission/isolation, guarded Git, preview isolation, recovery tests with evidence | Not authorized |
-| P1 | Platform foundation and Studio Canvas shell | Local API, DB/migrations, authentication, registry/onboarding, tokens/themes, secure process boundaries | Planned |
-| P2 | Lead conversation and durable orchestration | Four modes, persistent sessions/streaming, plan validation, role profiles, queue and recovery | Planned |
-| P3 | Engineering collaboration | Templates, dependency scheduling, bounded retries, worktree/local commits, handoff/review and verified approval executor | Planned |
-| P4 | Operational UI | Overview, Command Center, Workflows, Agent Team, Approvals, Observability, consistent task inspector/errors and accessibility | Planned |
-| P5 | Product workspace | Catalog and version information, approved local launcher, readiness/stop/logs and safe preview | Planned |
-| P6 | Stabilization and owner pilot | Security/capacity/recovery tests, backup/restore, docs, visual and workflow acceptance | Planned |
+| R0 | C-003 consolidation, C-004 joint document review | Technical and visual baseline agreed; P0 setup conditions and separate owner authorization | C-004 pending |
+| P0A | Script-only isolation before official login; supported subscription and credential protection | V04 initial script probes → V01 → V04 safe tool-path; no paid fallback or credential exposure | Not authorized |
+| P0B | Supervised sessions, quota/usage, controlled concurrency and recovery | V02, V07 accounting, V03 cap/leases, V09; live only within owner reserve | Not authorized |
+| P0C | Git, evidence, hostile input, preview and redaction prototypes | V05, V06, V10, V08, V11; mandatory checks pass; evidence reviewed, owner authorizes P1 | Not authorized |
+| P1 | Thin end-to-end engineering slice in disposable project | Secure API/SQLite, Lead Discuss/Plan/Execute/Audit, plan, Developer, trusted local commit, pinned independent review, owner acceptance, basic Approvals, exact tested fixture delivery | Planned |
+| P2 | Multi-project concurrent orchestration | Durable scheduler/role caps, separate contexts, built-in templates, memory/profiles, retries, dependency and recovery tests | Planned |
+| P3 | Full operational UI and product experience | Overview, Command Center, Workflows, Projects/Product gallery, Team, Approvals, Usage/Runs/Audit, Settings, local previews; dark/light/responsive tested | Planned |
+| P4 | Stabilization and owner pilot | Security/limit/recovery regression, backup/restore, storage/cleanup, UX acceptance, installation docs, explicit representative repo authorization | Planned |
 
 ## Design progress
-- [x] Studio Canvas selected by owner.
-- [x] Initial concept group: Overview, Command Center, corrected Workflow Canvas, Observability.
-- [x] UI/UX v0.1 and Product/Technical v0.3 review drafts.
-- [ ] Owner feedback on detailed screen density, controls and design tokens.
-- [ ] Projects/Product Workspace & gallery high-fidelity design.
-- [ ] Agent Team configuration high-fidelity design.
-- [ ] Reviews & Approvals high-fidelity design.
-- [ ] Settings & Integrations high-fidelity design.
-- [ ] Full dark-theme and responsive states; accessibility checks after design/implementation.
-- [ ] Claude C-001 review and reconciliation.
-- [ ] Owner authorizes P0 only after joint agreement.
+- [x] Studio Canvas hybrid selected.
+- [x] Initial historical concept group: Overview, Command Center, corrected Workflow Canvas, Observability.
+- [x] Claude C-002 review and owner responses to Q1–Q8.
+- [x] C-003 proposed Ocean Studio cool semantic light/dark token pairs; no-purple direction approved; calculated sample contrast pairs.
+- [ ] Claude C-004 consistency/risk review of consolidated v0.4/v0.2 and stage gates.
+- [ ] Owner acceptance of final detailed palette, controls and layouts.
+- [ ] Approval Center high-fidelity design (first).
+- [ ] Projects/Product Gallery, Agent Team, Settings/Runtime Management.
+- [ ] Refresh core visual mockups to new palette and consistent states; dark/responsive/failure/empty states and rendered accessibility.
+- [ ] Owner confirms usage credits off, official policy/auth, authorized disposable setup and separately authorizes P0.
 
-Future scope: custom visual workflow authoring, extra roles/multi-user, cloud, richer multi-service previews, advanced RAG, deployment automation. Do not schedule as MVP without owner decision.
+Future: visual workflow authoring, optional extra theme families (architecture supports them initially), multi-service previews, multi-user/cloud, extra roles, richer RAG and deployment; separately approved only.
 
-See [specification §11–12](DevSpace-Product-and-Technical-Spec-v0.3.md) for phase descriptions and acceptance tests A01–A22. Every phase requires evidence and owner acceptance. Update this tracker from verified work, not optimism or model output.
+See [technical v0.4 §11–12](DevSpace-Product-and-Technical-Spec-v0.4.md), [P0 plan v0.2](../architecture/PHASE-0-VALIDATION-PLAN-v0.2.md) and [collaboration log](../agents/COLLAB.md). Preserve C-002 review history; mark phases done only with verified evidence and owner acceptance.

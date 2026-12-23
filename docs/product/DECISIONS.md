@@ -1,6 +1,6 @@
 # DevSpace decision register
 
-Status: owner-approved baseline as of 23 December 2026; implementation is not authorized.
+Status: D01–D22 owner-approved as of 23 December 2026 (C-003); consolidated technical/design details pending Claude review, P0 and subsequent implementation not authorized.
 
 | ID | Approved decision |
 |---|---|
@@ -17,21 +17,33 @@ Status: owner-approved baseline as of 23 December 2026; implementation is not au
 | D11 | Built-in workflow templates initially; custom workflows later |
 | D12 | Local application previews and launch controls inside DevSpace |
 | D13 | Intended inference funding: owner's Claude Pro subscription; no API usage/extra paid fallback without owner decision |
+| D14 | Q1: test dedicated WSL2 distribution with per-run containers as runtime hypothesis, VM fallback if containment fails; Windows host stays local-first |
+| D15 | Q2: worker receives standalone isolated clone, trusted Git service owns isolated worktree and creates automatic local commit; D10 push/merge gates unchanged |
+| D16 | Q3: personal owner use, official Claude sign-in only, usage credits off, verified plan funding, no paid fallback; verify current provider policy and account in P0 |
+| D17 | Q4: four remains global hard maximum including Lead; adjustable lower effective cap and owner usage reserve |
+| D18 | Q5: one active execution per role in MVP, configurable policy; persistent sessions distinct from processes |
+| D19 | Q6: owner gives final product acceptance, distinct from Lead technical completeness; separate explicit approval for each push or merge |
+| D20 | Q7: SQLite initially, single trusted writer and durable DB-backed jobs; confirm adequacy after P0, revisit PostgreSQL only with evidence |
+| D21 | Q8: staged P0A–C then thin end-to-end P1 slice; broader orchestration/dashboards follow |
+| D22 | Studio Canvas hybrid, modern cool and refreshing, no purple in light or dark; extensible theme families later (owner 23 Dec 2026) |
 
 The earlier proposals for a two-agent global cap and Minimal Studio-only identity are superseded by D09 and Studio Canvas selection respectively.
 
-## Recommendations requiring joint technical review
-| Topic | Current proposal | Status |
-|---|---|---|
-| Runtime | Official Claude Agent SDK TypeScript; dedicated identifiable runs; avoid unscheduled nested agents | Proposed; P0 validation |
-| Role scheduling | Cap four physically running agents globally including Lead and one active execution per role; queue safely | Proposed interpretation of D09 |
-| Host isolation | Native Windows vs WSL2/isolated runner; choose only after containment and account proof | Open |
-| Stack | Angular/Signals/RxJS/CDK, NestJS, PostgreSQL, durable jobs, SSE; optional Prisma, Cytoscape.js, ECharts, Monaco | Proposed |
-| Git trust | Trusted local Git service, separate approved remote executor; no unrestricted repo credentials for workers, draft PR/force push policies | Proposed; human push/merge gate mandatory |
-| Preview | Approved local commands, separate origin, loopback ports, browser tab fallback if safe embedding not feasible | Proposed |
-| Model choice | Configurable routine/complex/lightweight model presets; availability and quota verified on account | Proposed |
-| Retention | Sanitized structured logs and artifacts; configurable retention/backup; no indiscriminate raw sensitive transcript capture | Proposed |
-| UI hierarchy | 8 entries with Products as Projects subview and Usage/Runs/Audit inside Observability | Proposed; overview/command/workflow/observability concepts ready |
-| UI completion | Project/Product, Agent Team, Approvals, Settings, dark/responsive details | Pending visual review |
+## Approved direction versus proof and proposed defaults
+The owner approved all Q1–Q8 and requested removal of purple on 23 December 2026. This is approval of design/architecture direction, not evidence of working capability or authorization for P0. No owner question Q1–Q8 remains unanswered.
 
-Approval of a design direction does not mean visual mockups or full technical proposal are final. Add future approved decisions with date/owner confirmation, note superseded choices and update affected documents. Preserve history.
+| Topic | Consolidated direction / remaining work | Status |
+|---|---|---|
+| Runtime | Official Claude Agent SDK TypeScript, short separately identifiable runs, no nested unscheduled Agent tool; explicit tested tool profiles | Proposed details; P0 |
+| Host | WSL2 per-run container then full VM fallback; never assume containment; safe official credential separation is mandatory | D14 approved hypothesis; unverified |
+| Scheduling | Current cap starts provisionally at 2; owner reserve, priority Lead turns and real process exit; four max and one per role approved | D17–18; tune P0 |
+| Stack | Angular/Signals/RxJS/CDK, NestJS, SQLite single-writer durable scheduler, REST/SSE; HTML + SVG workflow; ECharts/Monaco candidates | DB direction approved D20; exact versions and compatibility pending |
+| Git | No-remote clone, validated change import, trusted worktree commit, exact source/destination/candidate, fresh approval on any scope movement; no pushes/merges from workers | D10/D15/D19; prove V05 |
+| Funding | Credits off (owner must confirm), official personal sign-in and funding preflight; no credit-only models or inherited paid credentials; clarify policy if needed | D13/D16; not yet verified |
+| Acceptance | Owner final acceptance separate from delivery, Lead checks completeness; deterministic low-risk policy before any shortcut | D19; proposed controls |
+| Preview | Different hostname, restricted loopback preview, approved command and revision, browser tab baseline; embedding only if isolation proven | D12; prove V08 |
+| Retention | Sanitized structured logs, protected native session records; backup/restore, disk limits and secret-scan policy to refine | Proposed controls |
+| UI | Ocean Studio light/dark cool palette proposed; no purple approved. Exact tokens/contrast, shell and screen mockups to review; Approvals first | D05/D22 direction approved |
+| Budget | Proposed P0 limits, reserve thresholds and exact cap are not account guarantees or spending authorization | Proposed; require P0 setup confirmation |
+
+No other decisions are implied. See [C-003 review disposition](../architecture/C-003-CONSOLIDATION.md), [v0.4 technical spec](DevSpace-Product-and-Technical-Spec-v0.4.md), [v0.2 design](../design/DevSpace-Studio-Canvas-UI-UX-v0.2.md). Preserve earlier v0.3/v0.1 documents and C-002 as history. Explicit owner authorization still needed before any P0 execution or merge.

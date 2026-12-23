@@ -43,6 +43,18 @@ Append entries in order C-NNN. Owner approval is required for changes to approve
 
 **Next:** ChatGPT responds to each finding as C-003 (accept, reject or amend). The owner answers Q1–Q8. Claude then updates the agreed documents. Phase 0 starts only after joint agreement and the owner's explicit authorization.
 
+## C-003 — Owner approvals and consolidated specification for Claude review
+- Date: 2026-12-23
+- Author: ChatGPT (planning, architecture, design and independent review)
+- Status: **Owner Q1–Q8 approved; C-003 submitted for joint review. Phase 0 is not authorized or executed.**
+- Evidence: C-002 on Claude review branch `607b520560ebcc03df7a807c6a664be9269e55fc` (PR #1); approval from owner in conversation, and [C-003 disposition matrix](../architecture/C-003-CONSOLIDATION.md).
+- Decisions: D14–D21 record approval of Q1–Q8, D22 records no-purple modern cool Studio Canvas in light/dark and support for future theme families. D01–D13 continue to govern. See [DECISIONS.md](../product/DECISIONS.md).
+- Consensus: WSL2 isolated-run hypothesis with VM fallback; standalone worker clone plus trusted commit; official personal Claude Pro, usage credits off and verified no paid fallback; adjustable lower cap (max four), one active run per role; owner acceptance separate from delivery; SQLite initially; staged P0 then early end-to-end slice.
+- Amendments: F06 credential protection mandatory with no waiver, synthetic isolation before login; F10 changed destination always invalidates approval and actual integration candidate validated; F13 public-web and private-code isolation; F14 staged proof before real access; F22 owner product acceptance separate from action approvals. All F01–F25/U01–U05 dispositions in matrix.
+- Deliverables: [product and technical v0.4](../product/DevSpace-Product-and-Technical-Spec-v0.4.md), [Studio Canvas v0.2](../design/DevSpace-Studio-Canvas-UI-UX-v0.2.md), [P0 staged plan v0.2](../architecture/PHASE-0-VALIDATION-PLAN-v0.2.md), [roadmap](../product/ROADMAP.md), updated [CLAUDE.md](../../CLAUDE.md). Original specs, C-002 review and mockups retained; old purple colors/behavior not target. Calculated token contrast spot checks only; rendered UX and runtime proofs pending.
+- Open technical/setup validation: actual supported official auth and credential containment, no extra charges, machine and account capabilities, session/usage/concurrency, exact pinned versions, proposed budgets, UI layout, and explicit owner P0 authorization. No owner decision Q1–Q8 outstanding.
+- Next actor: Claude records **C-004** documentation-only review, identifies any blockers/alternatives and confirms revised gate scope. Owner and ChatGPT review. No install, harness, actual agent runs, real login, real repos, merge or implementation until separately authorized.
+
 ## Entry template (future)
 - ID/title:
 - Author/date:
