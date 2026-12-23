@@ -1,6 +1,6 @@
 # Phase 0 — validation review brief
 
-**Historical C-001 brief. Current candidate: [staged P0 plan v0.2](PHASE-0-VALIDATION-PLAN-v0.2.md), incorporating C-003 owner decisions. Do not execute until joint C-004 review and separate owner authorization.**
+**Historical C-001 brief. Current candidate: [staged P0 plan v0.3](PHASE-0-VALIDATION-PLAN-v0.3.md), incorporating C-003 and C-004 owner decisions. Do not execute until joint agreement after C-005 and separate owner authorization.**
 
 The intended application is local-first on the owner's Windows PC, using supported Claude Pro authentication. Provider policy, account eligibility/model availability and actual concurrency are not yet tested. Review the proposed test matrix, challenge assumptions and propose a runnable disposable proof with success/fail evidence before authorizing any application implementation.
 

@@ -1,6 +1,6 @@
 # DevSpace decision register
 
-Status: D01–D22 owner-approved as of 23 December 2026 (C-003); consolidated technical/design details pending Claude review, P0 and subsequent implementation not authorized.
+Status: D01–D26 owner-approved as of 23 December 2026 (C-003, C-004); consolidated technical/design details pending ChatGPT C-005. **P0, including Stage A, and all implementation are not authorized.**
 
 | ID | Approved decision |
 |---|---|
@@ -26,16 +26,20 @@ Status: D01–D22 owner-approved as of 23 December 2026 (C-003); consolidated te
 | D20 | Q7: SQLite initially, single trusted writer and durable DB-backed jobs; confirm adequacy after P0, revisit PostgreSQL only with evidence |
 | D21 | Q8: staged P0A–C then thin end-to-end P1 slice; broader orchestration/dashboards follow |
 | D22 | Studio Canvas hybrid, modern cool and refreshing, no purple in light or dark; extensible theme families later (owner 23 Dec 2026) |
+| D23 | O1: two-container run design as the P0 hypothesis. The official Claude process and login stay in an agent container; project code and commands run in a separate per-run work container. Refines D14 |
+| D24 | O2: P0 on the owner's PC follows an owner-approved setup sheet; the owner runs Windows and administrator steps, and Claude's access is limited |
+| D25 | O3: owner product acceptance is required before merging into a project's main branch, not before pushing a work branch. Each push and merge still needs its own approval. Refines D19 |
+| D26 | O4: authorize P0 Stage A first and separately; Stages B and C are decided from its evidence. This is agreement to the approach, **not** authorization to start. Refines D21 |
 
 The earlier proposals for a two-agent global cap and Minimal Studio-only identity are superseded by D09 and Studio Canvas selection respectively.
 
 ## Approved direction versus proof and proposed defaults
-The owner approved all Q1–Q8 and requested removal of purple on 23 December 2026. This is approval of design/architecture direction, not evidence of working capability or authorization for P0. No owner question Q1–Q8 remains unanswered.
+The owner approved all Q1–Q8 and requested removal of purple on 23 December 2026. This is approval of design/architecture direction, not evidence of working capability or authorization for P0. No owner question Q1–Q8 remains unanswered. The owner agreed to C-004 questions O1–O4 on the same date, recorded as D23–D26.
 
 | Topic | Consolidated direction / remaining work | Status |
 |---|---|---|
 | Runtime | Official Claude Agent SDK TypeScript, short separately identifiable runs, no nested unscheduled Agent tool; explicit tested tool profiles | Proposed details; P0 |
-| Host | WSL2 per-run container then full VM fallback; never assume containment; safe official credential separation is mandatory | D14 approved hypothesis; unverified |
+| Host | WSL2 with separate agent and per-run work containers, then full VM fallback; never assume containment; safe official credential separation is mandatory | D14/D23 approved hypothesis; unverified |
 | Scheduling | Current cap starts provisionally at 2; owner reserve, priority Lead turns and real process exit; four max and one per role approved | D17–18; tune P0 |
 | Stack | Angular/Signals/RxJS/CDK, NestJS, SQLite single-writer durable scheduler, REST/SSE; HTML + SVG workflow; ECharts/Monaco candidates | DB direction approved D20; exact versions and compatibility pending |
 | Git | No-remote clone, validated change import, trusted worktree commit, exact source/destination/candidate, fresh approval on any scope movement; no pushes/merges from workers | D10/D15/D19; prove V05 |
@@ -46,4 +50,4 @@ The owner approved all Q1–Q8 and requested removal of purple on 23 December 20
 | UI | Ocean Studio light/dark cool palette proposed; no purple approved. Exact tokens/contrast, shell and screen mockups to review; Approvals first | D05/D22 direction approved |
 | Budget | Proposed P0 limits, reserve thresholds and exact cap are not account guarantees or spending authorization | Proposed; require P0 setup confirmation |
 
-No other decisions are implied. See [C-003 review disposition](../architecture/C-003-CONSOLIDATION.md), [v0.4 technical spec](DevSpace-Product-and-Technical-Spec-v0.4.md), [v0.2 design](../design/DevSpace-Studio-Canvas-UI-UX-v0.2.md). Preserve earlier v0.3/v0.1 documents and C-002 as history. Explicit owner authorization still needed before any P0 execution or merge.
+No other decisions are implied. See [C-003 review disposition](../architecture/C-003-CONSOLIDATION.md), [C-004 review](../architecture/C-004-BASELINE-REVIEW.md), [v0.5 technical spec](DevSpace-Product-and-Technical-Spec-v0.5.md), [v0.2 design](../design/DevSpace-Studio-Canvas-UI-UX-v0.2.md). Preserve earlier v0.3/v0.4/v0.1 documents, earlier P0 plans and C-002 as history. Explicit owner authorization still needed before any P0 execution or merge.

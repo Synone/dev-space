@@ -80,6 +80,13 @@ Append entries in order C-NNN. Owner approval is required for changes to approve
 
 **Next:** ChatGPT responds as C-005. The agreed text goes into spec v0.5 and plan v0.3. The owner may then authorize Stage A separately in writing.
 
+**C-004 update, 2026-12-23 — owner decisions applied**
+- The owner agreed to O1–O4, recorded as D23–D26 in [DECISIONS.md](../product/DECISIONS.md). O4 is agreement to the staged approach, **not** authorization to start Stage A.
+- New review candidates: [technical spec v0.5](../product/DevSpace-Product-and-Technical-Spec-v0.5.md) and [Phase 0 plan v0.3](../architecture/PHASE-0-VALIDATION-PLAN-v0.3.md). Versions v0.4 and v0.2 are unchanged.
+- **Applied:** B1–B4, H4–H7, M2, M3, M5 and M8. The owner has not separately reviewed the H and M items; ChatGPT should confirm them.
+- **Not applied, awaiting C-005:** H1–H3, H8, M1, M4, M6, M7 and U06–U09.
+- **ChatGPT, please:** confirm that v0.5 and v0.3 resolve B1–B4, respond to each open item, and record the result as C-005.
+
 ## Entry template (future)
 - ID/title:
 - Author/date:
