@@ -1,6 +1,6 @@
 # DevSpace decision register
 
-Status: D01–D26 owner-approved as of 23 December 2026 (C-003, C-004); C-005 consolidated candidate pending Claude C-006 and joint review. **P0, including Stage A, and all implementation are not authorized.**
+Status: D01–D28 owner-approved as of 23 December 2026. C-005 is the accepted baseline; ChatGPT's C-007 review of the Docker Desktop change is pending. **P0, including Stage A, and all implementation are not authorized.**
 
 | ID | Approved decision |
 |---|---|
@@ -30,6 +30,8 @@ Status: D01–D26 owner-approved as of 23 December 2026 (C-003, C-004); C-005 co
 | D24 | O2: P0 on the owner's PC follows an owner-approved setup sheet; the owner runs Windows and administrator steps, and Claude's access is limited |
 | D25 | O3: owner product acceptance is required before merging into a project's main branch, not before pushing a work branch. Each push and merge still needs its own approval. Refines D19 |
 | D26 | O4: authorize P0 Stage A first and separately; Stages B and C are decided from its evidence. This is agreement to the approach, **not** authorization to start. Refines D21 |
+| D27 | Phase 0 uses Docker Desktop instead of a dedicated WSL2 distribution, with synthetic projects only. The owner decides again before any real project. Refines D14; D23 unchanged |
+| D28 | C-005 accepted as the baseline. V06 probe 5 must pass in P2 before revised-prerequisite workflows are enabled, and V08b before previews are enabled in P3. V04 and V08a stay mandatory in Phase 0. **Not** authorization to start |
 
 The earlier proposals for a two-agent global cap and Minimal Studio-only identity are superseded by D09 and Studio Canvas selection respectively.
 
@@ -39,7 +41,7 @@ The owner approved all Q1–Q8 and requested removal of purple on 23 December 20
 | Topic | Consolidated direction / remaining work | Status |
 |---|---|---|
 | Runtime | Official Claude Agent SDK TypeScript, short separately identifiable runs, no nested unscheduled Agent tool; explicit tested scoped tool broker/private profile; public research isolated, exact outbound approval and disabled absent proof | Proposed details; P0 |
-| Host | WSL2 with separate agent and per-run work containers, then full VM fallback; never assume containment; safe official credential separation is mandatory | D14/D23 approved hypothesis; unverified |
+| Host | Docker Desktop (WSL2 engine) with separate agent and per-run work containers for synthetic Phase 0 work, then full VM fallback; new owner decision before real projects; never assume containment; safe official credential separation is mandatory | D14/D23/D27 approved hypothesis; unverified |
 | Scheduling | Current cap starts provisionally at 2; one slot reserved for Lead (at cap ≥2), eligible dispatch target, usage reserve, priority and confirmed process exit; four max and one per role approved | D17–18; tune P0 |
 | Stack | Angular/Signals/RxJS/CDK, NestJS, SQLite single-writer durable scheduler, REST/SSE; HTML + SVG workflow; ECharts/Monaco candidates | DB direction approved D20; exact versions and compatibility pending |
 | Git | No-remote clone, validated change import, trusted worktree commit, exact source/destination/candidate, fresh approval on any scope movement; no pushes/merges from workers | D10/D15/D19/D25; prove V05 |
@@ -49,7 +51,7 @@ The owner approved all Q1–Q8 and requested removal of purple on 23 December 20
 | Retention | Sanitized structured logs, protected native session records; backup/restore, disk limits and secret-scan policy to refine | Proposed controls |
 | UI | Ocean Studio light/dark cool palette with neutral role chips, separate state colors, focus/unknown-state and chart token proposals; no purple approved. Exact layouts to review; Approvals first | D05/D22 direction approved |
 | Budget | Proposed P0 limits, reserve thresholds and exact cap are not account guarantees or spending authorization | Proposed; require P0 setup confirmation |
-| Stage sequencing | Stage A only after approved setup + explicit written authorization; B after A evidence, C after B evidence; P0 management isolation mandatory, full preview and graph product tests staged later by proposed scope | D21/D24/D26; C-006/owner must accept scope and authorize each stage separately |
+| Stage sequencing | Stage A only after approved setup + explicit written authorization; B after A evidence, C after B evidence; P0 management isolation mandatory, full preview and graph product tests staged later | D21/D24/D26/D28; owner authorizes each stage separately |
 | Import/export | Owner-side minimal committed snapshot; exact provenance and manifest, authentic Git ancestry separately approved; no Windows mount or dirty working copy, export to new folder only with approval | Engineering proposal H3; prove V05 before real use |
 
 No other decisions are implied. See [C-003 review disposition](../architecture/C-003-CONSOLIDATION.md), [C-004 review](../architecture/C-004-BASELINE-REVIEW.md), [v0.5 technical spec](DevSpace-Product-and-Technical-Spec-v0.5.md), [v0.3 design](../design/DevSpace-Studio-Canvas-UI-UX-v0.3.md), [C-005 disposition](../architecture/C-005-CONSOLIDATION.md). Preserve earlier v0.3/v0.4/v0.1 documents, earlier P0 plans and C-002 as history. Explicit owner authorization still needed before any P0 execution or merge.

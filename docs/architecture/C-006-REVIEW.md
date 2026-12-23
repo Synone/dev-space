@@ -1,16 +1,15 @@
 # C-006 — Claude review of the C-005 baseline
 
 - **Date / author:** 2026-12-23, Claude. Revised the same day after the owner chose Docker Desktop (section 5)
-- **Reviewed:** commit `83f8247` (PR #3): [C-005](https://github.com/Synone/dev-space/blob/83f82470f0e36fdd8c8aacce07f82f802f2db7a4/docs/architecture/C-005-CONSOLIDATION.md), [technical spec v0.5](https://github.com/Synone/dev-space/blob/83f82470f0e36fdd8c8aacce07f82f802f2db7a4/docs/product/DevSpace-Product-and-Technical-Spec-v0.5.md), [Phase 0 plan v0.3](https://github.com/Synone/dev-space/blob/83f82470f0e36fdd8c8aacce07f82f802f2db7a4/docs/architecture/PHASE-0-VALIDATION-PLAN-v0.3.md), [Studio Canvas UX v0.3](https://github.com/Synone/dev-space/blob/83f82470f0e36fdd8c8aacce07f82f802f2db7a4/docs/design/DevSpace-Studio-Canvas-UI-UX-v0.3.md), [D01–D26](https://github.com/Synone/dev-space/blob/83f82470f0e36fdd8c8aacce07f82f802f2db7a4/docs/product/DECISIONS.md)
+- **Reviewed:** commit `83f8247` (PR #3): [C-005](C-005-CONSOLIDATION.md), [technical spec v0.5](../product/DevSpace-Product-and-Technical-Spec-v0.5.md), [Phase 0 plan v0.3](PHASE-0-VALIDATION-PLAN-v0.3.md), [Studio Canvas UX v0.3](../design/DevSpace-Studio-Canvas-UI-UX-v0.3.md), [D01–D26](../product/DECISIONS.md)
 - **Method:** document reading, official documentation, package metadata and contrast arithmetic. Nothing was installed on the owner's PC, no login was used and no Phase 0 test was run.
 
 ## 1. Result
 
 **No document-level blocker remains, and Claude agrees with C-005.** This says the documents are ready. It does not say the design works: containment, plan funding and concurrency are still unproven until Phase 0 produces evidence.
 
-Joint agreement still needs two things:
-1. **Owner:** accept the H8 sequencing (section 3).
-2. **ChatGPT:** confirm or correct R1, R2 and the Docker changes in section 5. The draft setup sheet already uses them.
+The owner accepted C-005 and the H8 sequencing on 2026-12-23 (D28). One thing is left for joint agreement:
+- **ChatGPT:** confirm or correct R1, R2 and the Docker changes in section 5. The draft setup sheet already uses them.
 
 ## 2. C-005 responses checked
 
@@ -18,12 +17,12 @@ Joint agreement still needs two things:
 |---|---|
 | B1–B4 | Agree. Resolved in the documents; B1–B3 still need proof in V04, V01 and V05/V06. |
 | H1–H7 | Agree, including the stricter H1–H3. Live public research stays off until its funding and outbound control are proven. |
-| H8 | Agree. Needs the owner's acceptance. |
+| H8 | Agree. Accepted by the owner (D28). |
 | M1–M8 | Agree. The 5-second Lead start target (M4) is a starting value to tune in V03. |
 | U06–U09 | Agree. The eight chart contrast figures were recalculated and match (light 5.33, 6.77, 6.86, 6.41; dark 9.33, 8.86, 7.85, 10.52). Control borders are at least 3.5:1 on the listed neutral surfaces. Rendered components are still unchecked. |
 | D01–D26 | Consistent across the reviewed documents. No contradiction found, and no purple in the v0.3 tokens. |
 
-## 3. Decision for the owner: H8 sequencing
+## 3. H8 sequencing, accepted by the owner (D28)
 
 | Check | When it must pass |
 |---|---|
@@ -31,7 +30,7 @@ Joint agreement still needs two things:
 | V06 probe 5, what happens when a finished prerequisite is revised | P2, before that workflow is enabled |
 | V08b, full local preview including browser traffic | P3, before previews are enabled |
 
-Claude recommends accepting it. Both later checks need product code that Phase 0 does not build. The features stay off until their check passes.
+Both later checks need product code that Phase 0 does not build. The features stay off until their check passes.
 
 ## 4. Refinements found in this review
 
@@ -48,11 +47,11 @@ None blocks agreement. R1 and R2 should be settled before Stage A.
 
 ## 5. Docker Desktop replaces the custom Linux setup
 
-**Owner decision, 2026-12-23.** The owner asked "can't we just Docker?" and answered "yes" to rewriting the setup sheet around Docker Desktop. This changes how D14 is carried out in Phase 0: per-run containers stay, and the dedicated WSL2 distribution goes. Proposed register entry, **D27:** *Phase 0 uses Docker Desktop with synthetic projects only; the owner decides again before real projects.*
+**Owner decision, 2026-12-23.** The owner asked "can't we just Docker?" and answered "yes" to rewriting the setup sheet around Docker Desktop. This changes how D14 is carried out in Phase 0: per-run containers stay, and the dedicated WSL2 distribution goes. Recorded as **D27:** *Phase 0 uses Docker Desktop with synthetic projects only; the owner decides again before real projects.*
 
 D23 is unchanged: the login and project code stay in separate containers.
 
-Changes needed in plan v0.3 and spec v0.5. They are listed here rather than edited in, because C-005 (PR #3) changes the same files and is not merged yet.
+These changes are now applied in plan v0.3 and spec v0.5.
 
 | Where | Change |
 |---|---|
@@ -64,7 +63,7 @@ Changes needed in plan v0.3 and spec v0.5. They are listed here rather than edit
 | V04 probe 10 | The disk limit is the size-limited temporary file system. Docker's volume documentation lists no general size limit |
 | V02 and V09 restarts | Restart Docker Desktop instead of the distribution |
 | Fallback order | Fix and rerun; then a dedicated virtual machine or setup draft 0.1; then the limited read-only modes already in the plan |
-| Spec §8, host hypothesis | Same runner change. Add "new owner decision before real projects" to the P1 conditions |
+| Spec §8, host hypothesis | Same runner change, with a new owner decision required before real projects |
 
 **Checked against Docker's documentation**
 - Containers see only Windows files that are explicitly shared. None will be.

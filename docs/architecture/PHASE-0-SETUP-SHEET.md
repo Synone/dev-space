@@ -2,7 +2,7 @@
 
 - **Version / date / author:** draft 0.2, 2026-12-23, Claude
 - **Status:** **DRAFT. Not approved. Do not run anything in this document yet**, except the read-only checks in section 2 if the owner chooses.
-- **Basis:** the owner chose Docker on 2026-12-23. Follows plan v0.3 §2.1 at commit `83f8247`, decision D24, and the plan changes in the [C-006 review](C-006-REVIEW.md) §5.
+- **Basis:** the owner chose Docker on 2026-12-23. Follows plan v0.3 §2.1, decisions D24 and D27, and the [C-006 review](C-006-REVIEW.md).
 - **Replaces:** draft 0.1, a custom Ubuntu and Podman design kept in Git history at commit `b31903d`.
 - **Untested:** Claude has not used the PC. The commands come from official documentation and have never been run on it. If a result differs from this sheet, stop.
 

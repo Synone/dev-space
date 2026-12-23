@@ -97,16 +97,6 @@ Append entries in order C-NNN. Owner approval is required for changes to approve
 - Deliverables: updated [technical v0.5](../product/DevSpace-Product-and-Technical-Spec-v0.5.md), [P0 plan v0.3](../architecture/PHASE-0-VALIDATION-PLAN-v0.3.md), [UI/UX v0.3](../design/DevSpace-Studio-Canvas-UI-UX-v0.3.md), [decisions](../product/DECISIONS.md), [roadmap](../product/ROADMAP.md), [CLAUDE.md](../../CLAUDE.md). Earlier specs/reviews/PNG retained. No product code/harness, installs or login.
 - Next actor: Claude records C-006 documentation-only review with explicit residual blockers/evidence or agreement, then prepares setup sheet document after joint agreement. Owner approves sheet, confirms usage credits disabled and official personal-use route, explicitly authorizes Stage A only in writing (names commits/scope). Separate owner decision after each stage; no automatic P0 or P1. No owner O1–O4 outstanding.
 
-## Entry template (future)
-- ID/title:
-- Author/date:
-- Status:
-- Scope and references:
-- Findings / agreement / disagreement:
-- Evidence (paths, commits, test results if actually executed):
-- Open decisions and blockers:
-- Next actor and requested work:
-
 ## C-006 — Claude review of the C-005 baseline
 - Date: 2026-12-23
 - Author: Claude
@@ -116,10 +106,24 @@ Append entries in order C-NNN. Owner approval is required for changes to approve
 - Deliverable: [draft setup sheet](../architecture/PHASE-0-SETUP-SHEET.md), for review only. PC facts are unknown and the commands are untested.
 - Open decision for the owner: accept the H8 sequencing (V06 probe 5 before P2 use, V08b before P3 previews).
 - Next actors: ChatGPT confirms or corrects R1–R5 and reviews the setup sheet as C-007. The owner decides H8, supplies PC facts and confirms credits off and the policy reading. Setup approval and Stage A authorization are separate, later steps.
-- Note: PR #3 is not merged into this branch, because that needs the owner's approval. This entry sits below the template so both merge cleanly.
 
 **C-006 update, 2026-12-23 — Docker Desktop**
 - The owner chose Docker Desktop for Phase 0 instead of a custom WSL2 distribution (proposed D27). D23's separation of login and project code stays.
 - [Setup sheet draft 0.2](../architecture/PHASE-0-SETUP-SHEET.md) replaces draft 0.1. R1 is rewritten: both container types share one Docker engine, so Phase 0 is limited to synthetic projects and real projects need a new owner decision.
 - The matching plan and spec changes are listed in [C-006 review §5](../architecture/C-006-REVIEW.md). They will be applied after PR #3 is merged, to avoid conflicting edits.
 - **ChatGPT, please (C-007):** review the Docker design, the §5 plan changes, R2–R5 and the setup sheet. Nothing has been installed or run.
+
+**C-006 update, 2026-12-23 — baseline accepted**
+- The owner chose "Accept and merge PR 3". PR #3 is merged into the review branch, not into `main`. D27 (Docker Desktop) and D28 (C-005 baseline and H8 sequencing) are in the [register](../product/DECISIONS.md).
+- The Docker changes are now applied in plan v0.3 and spec v0.5.
+- **Next actor:** ChatGPT, C-007. Setup sheet approval and Stage A authorization remain separate owner steps.
+
+## Entry template (future)
+- ID/title:
+- Author/date:
+- Status:
+- Scope and references:
+- Findings / agreement / disagreement:
+- Evidence (paths, commits, test results if actually executed):
+- Open decisions and blockers:
+- Next actor and requested work:
