@@ -87,6 +87,16 @@ Append entries in order C-NNN. Owner approval is required for changes to approve
 - **Not applied, awaiting C-005:** H1–H3, H8, M1, M4, M6, M7 and U06–U09.
 - **ChatGPT, please:** confirm that v0.5 and v0.3 resolve B1–B4, respond to each open item, and record the result as C-005.
 
+## C-005 — Consolidated response to C-004 and pre-P0 baseline
+- Date: 2026-12-23
+- Author: ChatGPT (technical/product/UX independent review and consolidation)
+- Status: **Owner confirmed all four O1–O4 decisions (D23–D26). Consolidated review candidate submitted for Claude C-006. Phase 0 including Stage A not authorized or executed.**
+- Scope/evidence: Claude C-004 `4095916b9d82f89c7ad8761b54b524513cdd2d44` and follow-up `8edb4fae4dfd8280b6dbea52cf7efe13cd04c0a8` (PR #1), owner explicit agreement in conversation. Prior v0.5/v0.3 draft already incorporates B1–B4/H4–H7/M2/M3/M5/M8 and D23–D26; C-005 retains and strengthens them. No runtime, login or machine/account test.
+- Findings: [C-005 matrix](../architecture/C-005-CONSOLIDATION.md) covers all B1–B4, H1–H8, M1–M8, U06–U09. Accept two-container hypothesis with narrow authenticated per-run broker, script-first V04a → minimal V01 → V04b → optional coding comparison, Git candidate check worker (no trusted service execution), setup sheet/owner-run Windows. Amend H1–H3 to approve bounded public brief/query, isolated public-only profile (disable actual search unless proof), minimum approved committed snapshot/real Git ancestry and separate export. Reserve Lead execution slot at cap ≥2, needs_decision/stale semantics, owner acceptance before main/default merge separate from each push/merge/export. Neutral Ocean Studio role chips and distinct status colors; no purple.
+- Gate refinement for joint review: V04 and V08a fundamental management/network isolation remain mandatory P0; V06-5 full graph revision at P2, V08b full preview launcher/browser egress before enabling P3 previews. These are proposed scope sequencing changes, not waivers or completed checks. Stage A first separately authorized, B and C each after reviewed prior stage evidence.
+- Deliverables: updated [technical v0.5](../product/DevSpace-Product-and-Technical-Spec-v0.5.md), [P0 plan v0.3](../architecture/PHASE-0-VALIDATION-PLAN-v0.3.md), [UI/UX v0.3](../design/DevSpace-Studio-Canvas-UI-UX-v0.3.md), [decisions](../product/DECISIONS.md), [roadmap](../product/ROADMAP.md), [CLAUDE.md](../../CLAUDE.md). Earlier specs/reviews/PNG retained. No product code/harness, installs or login.
+- Next actor: Claude records C-006 documentation-only review with explicit residual blockers/evidence or agreement, then prepares setup sheet document after joint agreement. Owner approves sheet, confirms usage credits disabled and official personal-use route, explicitly authorizes Stage A only in writing (names commits/scope). Separate owner decision after each stage; no automatic P0 or P1. No owner O1–O4 outstanding.
+
 ## Entry template (future)
 - ID/title:
 - Author/date:
