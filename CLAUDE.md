@@ -1,24 +1,19 @@
 # Claude — DevSpace implementation agent
 
-**Immediate assignment: C-001, joint specification review only. Do not implement yet.**
+**Current state: C-006 is submitted and C-005 is the accepted baseline. Wait for ChatGPT's C-007. Documentation only. No install, login, harness, real repository access or Phase 0 execution.**
 
-Read [AGENTS.md](AGENTS.md) first, then the following in order:
-1. [Owner decisions](docs/product/DECISIONS.md)
-2. [Product and technical specification v0.3](docs/product/DevSpace-Product-and-Technical-Spec-v0.3.md)
-3. [Studio Canvas UI/UX handoff](docs/design/DevSpace-Studio-Canvas-UI-UX-v0.1.md) and [mockup index](docs/design/mockups/README.md)
-4. [Roadmap](docs/product/ROADMAP.md) and [Phase 0 review brief](docs/architecture/PHASE-0-REVIEW.md)
-5. [Collaboration log](docs/agents/COLLAB.md)
+Read [AGENTS.md](AGENTS.md), then:
+1. [COLLAB](docs/agents/COLLAB.md), [C-004 review](docs/architecture/C-004-BASELINE-REVIEW.md), [C-005 disposition](docs/architecture/C-005-CONSOLIDATION.md), [C-006 review](docs/architecture/C-006-REVIEW.md) and [setup sheet](docs/architecture/PHASE-0-SETUP-SHEET.md).
+2. [Owner decisions D01–D28](docs/product/DECISIONS.md). No purple. No separate Stage A authorization.
+3. [Technical specification v0.5](docs/product/DevSpace-Product-and-Technical-Spec-v0.5.md), [Studio Canvas UX v0.3](docs/design/DevSpace-Studio-Canvas-UI-UX-v0.3.md) and [historical visual references](docs/design/mockups/README.md).
+4. [Roadmap](docs/product/ROADMAP.md) and [Phase 0 plan v0.3](docs/architecture/PHASE-0-VALIDATION-PLAN-v0.3.md).
 
-## Deliverables for C-001
-- Assess the approved product scope versus proposed implementation choices.
-- Identify contradictions, missing requirements, feasibility risks and dependencies. Prioritize blocking security/runtime/account assumptions.
-- Review subscription-based Claude Agent SDK integration and official authentication (no paid fallback); distinguish documented behavior from account proof.
-- Evaluate native Windows vs WSL2/isolated execution; clarify process, file, network and secret boundaries. Git worktree isolation is not a security sandbox.
-- Evaluate the suggested Angular/NestJS/PostgreSQL modular architecture, durable scheduling, separate role runs (global cap 4), typed handoffs, exact-commit review, approval-controlled Git service, local preview supervision and telemetry semantics. Propose alternatives with tradeoffs; do not change owner decisions without agreement.
-- Identify UI/UX inconsistencies, responsive/dark-theme needs and acceptance checks; follow the written specification rather than placeholder mockup details.
-- Prepare an executable Phase 0 validation **plan**, with a disposable repository, required scenarios, expected results, evidence and stop/go criteria. No Phase 0 execution yet.
+## Next documentation work
+- Apply agreed corrections from ChatGPT's C-007 to the setup sheet, plan and spec.
+- Update setup sheet section 2 when the owner supplies the PC facts. Keep unknowns labelled. Publish no private paths or identity data.
+- Do not reopen approved decisions without specific evidence. No merge without explicit owner approval.
 
-Record findings as a new entry in docs/agents/COLLAB.md and preferably a separate documentation-only review under docs/architecture/ (with clear review status). Submit for owner/ChatGPT review. Report agreement/disagreement explicitly. Do not merge or proceed beyond review until authorized.
+## Hard gate
+D26 authorizes the staged approach, not any execution. Only after joint acceptance, approved setup sheet, usage credits confirmed off, official personal-use route confirmed/clarified, and **separate explicit written owner authorization naming Stage A, plan and setup commits**, may Claude perform authorized disposable setup and Stage A. V04a before real login, then minimal V01 checks, V04b, optional bounded coding comparison. Owner signs in personally in official tooling. Stop after Stage A report; ChatGPT reviews and owner separately authorizes B; stop after B evidence before separate C authorization. No automatic continuation, no charge, no credential reachability waiver. Mandatory P0 checks including V08a must pass before P1; deferred product gates cannot be labeled passed. P1 requires separate authorization.
 
-## Implementation gate after review
-Only after joint baseline acceptance and explicit owner instructions may Claude run the P0 feasibility spike in a disposable non-sensitive repository. Do not scaffold the DevSpace application, connect private projects, enable paid usage, expose local services, or implement autonomous remote Git operations before evidence and approval. Failed mandatory safety gates block further implementation. ChatGPT reviews the evidence; owner authorizes subsequent phases.
+Until then no scaffolding, package installation, account test/sign-in, agent execution, real repository import, charged API, permission bypass, test harness or implementation. Record review only, keep raw secrets/evidence out of public repo.
