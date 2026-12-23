@@ -1,6 +1,6 @@
 # DevSpace decision register
 
-Status: D01–D26 owner-approved as of 23 December 2026 (C-003, C-004); consolidated technical/design details pending ChatGPT C-005. **P0, including Stage A, and all implementation are not authorized.**
+Status: D01–D26 owner-approved as of 23 December 2026 (C-003, C-004); C-005 consolidated candidate pending Claude C-006 and joint review. **P0, including Stage A, and all implementation are not authorized.**
 
 | ID | Approved decision |
 |---|---|
@@ -34,20 +34,22 @@ Status: D01–D26 owner-approved as of 23 December 2026 (C-003, C-004); consolid
 The earlier proposals for a two-agent global cap and Minimal Studio-only identity are superseded by D09 and Studio Canvas selection respectively.
 
 ## Approved direction versus proof and proposed defaults
-The owner approved all Q1–Q8 and requested removal of purple on 23 December 2026. This is approval of design/architecture direction, not evidence of working capability or authorization for P0. No owner question Q1–Q8 remains unanswered. The owner agreed to C-004 questions O1–O4 on the same date, recorded as D23–D26.
+The owner approved all Q1–Q8 and requested removal of purple on 23 December 2026. This is approval of design/architecture direction, not evidence of working capability or authorization for P0. No owner question Q1–Q8 remains unanswered. The owner explicitly agreed to all O1–O4 and requested C-005 on the same date, recorded as D23–D26. No O1–O4 remains unanswered. C-005 proposes detailed corrections and exact sequencing; it is not an additional owner decision or permission to install or execute.
 
 | Topic | Consolidated direction / remaining work | Status |
 |---|---|---|
-| Runtime | Official Claude Agent SDK TypeScript, short separately identifiable runs, no nested unscheduled Agent tool; explicit tested tool profiles | Proposed details; P0 |
+| Runtime | Official Claude Agent SDK TypeScript, short separately identifiable runs, no nested unscheduled Agent tool; explicit tested scoped tool broker/private profile; public research isolated, exact outbound approval and disabled absent proof | Proposed details; P0 |
 | Host | WSL2 with separate agent and per-run work containers, then full VM fallback; never assume containment; safe official credential separation is mandatory | D14/D23 approved hypothesis; unverified |
-| Scheduling | Current cap starts provisionally at 2; owner reserve, priority Lead turns and real process exit; four max and one per role approved | D17–18; tune P0 |
+| Scheduling | Current cap starts provisionally at 2; one slot reserved for Lead (at cap ≥2), eligible dispatch target, usage reserve, priority and confirmed process exit; four max and one per role approved | D17–18; tune P0 |
 | Stack | Angular/Signals/RxJS/CDK, NestJS, SQLite single-writer durable scheduler, REST/SSE; HTML + SVG workflow; ECharts/Monaco candidates | DB direction approved D20; exact versions and compatibility pending |
-| Git | No-remote clone, validated change import, trusted worktree commit, exact source/destination/candidate, fresh approval on any scope movement; no pushes/merges from workers | D10/D15/D19; prove V05 |
+| Git | No-remote clone, validated change import, trusted worktree commit, exact source/destination/candidate, fresh approval on any scope movement; no pushes/merges from workers | D10/D15/D19/D25; prove V05 |
 | Funding | Credits off (owner must confirm), official personal sign-in and funding preflight; no credit-only models or inherited paid credentials; clarify policy if needed | D13/D16; not yet verified |
-| Acceptance | Owner final acceptance separate from delivery, Lead checks completeness; deterministic low-risk policy before any shortcut | D19; proposed controls |
-| Preview | Different hostname, restricted loopback preview, approved command and revision, browser tab baseline; embedding only if isolation proven | D12; prove V08 |
+| Acceptance | Owner final acceptance separate from delivery; required before merge into main/default, not before work-branch push; each action separately approved; Lead completeness check; deterministic low-risk policy before shortcut | D19/D25; proposed controls |
+| Preview | Different hostname, fixed-target loopback proxy, approved command/revision; prove browser content/egress and network, restricted tab or embed only if safe | D12; V08a mandatory P0 stand-ins, V08b before P3 enabling |
 | Retention | Sanitized structured logs, protected native session records; backup/restore, disk limits and secret-scan policy to refine | Proposed controls |
-| UI | Ocean Studio light/dark cool palette proposed; no purple approved. Exact tokens/contrast, shell and screen mockups to review; Approvals first | D05/D22 direction approved |
+| UI | Ocean Studio light/dark cool palette with neutral role chips, separate state colors, focus/unknown-state and chart token proposals; no purple approved. Exact layouts to review; Approvals first | D05/D22 direction approved |
 | Budget | Proposed P0 limits, reserve thresholds and exact cap are not account guarantees or spending authorization | Proposed; require P0 setup confirmation |
+| Stage sequencing | Stage A only after approved setup + explicit written authorization; B after A evidence, C after B evidence; P0 management isolation mandatory, full preview and graph product tests staged later by proposed scope | D21/D24/D26; C-006/owner must accept scope and authorize each stage separately |
+| Import/export | Owner-side minimal committed snapshot; exact provenance and manifest, authentic Git ancestry separately approved; no Windows mount or dirty working copy, export to new folder only with approval | Engineering proposal H3; prove V05 before real use |
 
-No other decisions are implied. See [C-003 review disposition](../architecture/C-003-CONSOLIDATION.md), [C-004 review](../architecture/C-004-BASELINE-REVIEW.md), [v0.5 technical spec](DevSpace-Product-and-Technical-Spec-v0.5.md), [v0.2 design](../design/DevSpace-Studio-Canvas-UI-UX-v0.2.md). Preserve earlier v0.3/v0.4/v0.1 documents, earlier P0 plans and C-002 as history. Explicit owner authorization still needed before any P0 execution or merge.
+No other decisions are implied. See [C-003 review disposition](../architecture/C-003-CONSOLIDATION.md), [C-004 review](../architecture/C-004-BASELINE-REVIEW.md), [v0.5 technical spec](DevSpace-Product-and-Technical-Spec-v0.5.md), [v0.3 design](../design/DevSpace-Studio-Canvas-UI-UX-v0.3.md), [C-005 disposition](../architecture/C-005-CONSOLIDATION.md). Preserve earlier v0.3/v0.4/v0.1 documents, earlier P0 plans and C-002 as history. Explicit owner authorization still needed before any P0 execution or merge.
